@@ -1,0 +1,1198 @@
+/*
+Archivo: assets/admin.css
+Estilos para el panel de administración
+*/
+
+/* =============================================================================
+   ESTILOS GENERALES DEL PLUGIN
+============================================================================= */
+
+.wpgss-status-ok {
+    color: #46b450;
+    font-weight: bold;
+}
+
+.wpgss-status-error {
+    color: #dc3232;
+    font-weight: bold;
+}
+
+.wpgss-status-pending {
+    color: #ffb900;
+    font-weight: bold;
+}
+
+.wpgss-status-processed {
+    color: #46b450;
+}
+
+/* =============================================================================
+   SISTEMA DE ALERTAS Y NOTIFICACIONES
+============================================================================= */
+
+.wpgss-alert {
+    padding: 12px 16px;
+    margin: 16px 0;
+    border-radius: 6px;
+    border-left: 4px solid;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.wpgss-alert-info {
+    background: #e3f2fd;
+    border-left-color: #2196f3;
+    color: #1565c0;
+}
+
+.wpgss-alert-success {
+    background: #e8f5e8;
+    border-left-color: #4caf50;
+    color: #2e7d32;
+}
+
+.wpgss-alert-warning {
+    background: #fff8e1;
+    border-left-color: #ff9800;
+    color: #e65100;
+}
+
+.wpgss-alert-error {
+    background: #ffebee;
+    border-left-color: #f44336;
+    color: #c62828;
+}
+
+.wpgss-alert strong {
+    font-weight: 600;
+}
+
+/* =============================================================================
+   ESTADO DE CONFIGURACIÓN
+============================================================================= */
+
+.wpgss-status-overview {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.wpgss-status-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin: 16px 0;
+}
+
+.wpgss-status-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #e9ecef;
+}
+
+.wpgss-status-icon.ok {
+    color: #28a745;
+}
+
+.wpgss-status-icon.error {
+    color: #dc3545;
+}
+
+.wpgss-status-icon.pending {
+    color: #ffc107;
+}
+
+.wpgss-help-link {
+    color: #007cba;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.wpgss-help-link:hover {
+    color: #005a87;
+    text-decoration: underline;
+}
+
+/* =============================================================================
+   SECCIÓN DE AYUDA
+============================================================================= */
+
+.wpgss-help-container {
+    max-width: 1000px;
+}
+
+.wpgss-help-section {
+    background: white;
+    border: 1px solid #e2e4e7;
+    border-radius: 8px;
+    margin: 24px 0;
+    overflow: hidden;
+}
+
+.wpgss-help-section h3 {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    margin: 0;
+    padding: 16px 20px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.wpgss-help-content {
+    padding: 20px;
+}
+
+.wpgss-help-content h4 {
+    color: #2c3e50;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 8px;
+    margin: 24px 0 16px 0;
+}
+
+.wpgss-help-content ol,
+.wpgss-help-content ul {
+    margin-left: 0;
+    padding-left: 24px;
+}
+
+.wpgss-help-content li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.wpgss-help-content code {
+    background: #f8f9fa;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: 'Monaco', 'Menlo', monospace;
+    color: #e83e8c;
+    border: 1px solid #e9ecef;
+}
+
+.wpgss-help-content strong {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* FAQ Específico */
+.wpgss-faq h4 {
+    color: #495057;
+    font-size: 16px;
+    border-left: 3px solid #007cba;
+    padding-left: 12px;
+    border-bottom: none;
+    margin: 20px 0 8px 0;
+}
+
+.wpgss-faq p {
+    margin-left: 15px;
+    color: #6c757d;
+    line-height: 1.6;
+}
+
+/* =============================================================================
+   ESTADÍSTICAS MEJORADAS
+============================================================================= */
+
+.wpgss-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.wpgss-stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border: 1px solid #e2e4e7;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+}
+
+.wpgss-stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.wpgss-stat-card.success {
+    border-left: 4px solid #28a745;
+}
+
+.wpgss-stat-card.pending {
+    border-left: 4px solid #ffc107;
+}
+
+.wpgss-stat-card.error {
+    border-left: 4px solid #dc3545;
+}
+
+.wpgss-stat-number {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+    color: #2c3e50;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.wpgss-stat-label {
+    font-size: 14px;
+    color: #6c757d;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.wpgss-stat-icon {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    font-size: 20px;
+    opacity: 0.3;
+}
+
+.wpgss-success-rate {
+    text-align: center;
+    padding: 12px;
+    border-radius: 6px;
+    margin-top: 16px;
+    font-size: 16px;
+}
+
+.wpgss-success-rate.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.wpgss-success-rate.warning {
+    background: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+
+.wpgss-success-rate.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.wpgss-stats-mini {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 16px 0;
+}
+
+.wpgss-stat-item {
+    flex: 1;
+    min-width: 120px;
+    text-align: center;
+    padding: 12px;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #e2e4e7;
+}
+
+.wpgss-stat-number.wpgss-stat-success {
+    color: #28a745;
+}
+
+.wpgss-stat-number.wpgss-stat-pending {
+    color: #ffc107;
+}
+
+.wpgss-stat-number.wpgss-stat-error {
+    color: #dc3545;
+}
+
+/* =============================================================================
+   LOGS Y TABLA MEJORADA
+============================================================================= */
+
+.wpgss-logs-controls {
+    background: #f8f9fa;
+    border: 1px solid #e2e4e7;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.wpgss-logs-filters {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin: 16px 0;
+    flex-wrap: wrap;
+}
+
+.wpgss-logs-filters select {
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: 1px solid #ccd0d4;
+}
+
+.wpgss-logs-table {
+    border: 1px solid #e2e4e7;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.wpgss-status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.wpgss-status-badge.wpgss-status-pending {
+    background: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+
+.wpgss-status-badge.wpgss-status-processed {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.wpgss-status-badge.wpgss-status-error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.wpgss-source-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 500;
+    background: #e9ecef;
+    color: #495057;
+}
+
+.wpgss-source-badge.wpgss-source-woocommerce {
+    background: #e3f2fd;
+    color: #1565c0;
+}
+
+.wpgss-source-badge.wpgss-source-elementor {
+    background: #fce4ec;
+    color: #ad1457;
+}
+
+.wpgss-time-ago {
+    color: #6c757d;
+    font-style: italic;
+}
+
+.wpgss-retry-count {
+    background: #fff3cd;
+    color: #856404;
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.wpgss-retry-none {
+    color: #6c757d;
+    font-size: 11px;
+}
+
+.wpgss-error-preview {
+    max-width: 300px;
+}
+
+.wpgss-logs-legend {
+    background: #f8f9fa;
+    padding: 16px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+.wpgss-logs-legend h4 {
+    margin-top: 0;
+    color: #495057;
+}
+
+.wpgss-logs-legend ul {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0;
+}
+
+.wpgss-logs-legend li {
+    padding: 4px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* =============================================================================
+   FORMULARIOS Y CAMPOS DE MAPEO
+============================================================================= */
+
+.wpgss-form-section {
+    margin: 30px 0;
+    border-top: 1px solid #e2e4e7;
+    padding-top: 20px;
+}
+
+.wpgss-form-section h3 {
+    color: #2c3e50;
+    border-bottom: 2px solid #e1e1e1;
+    padding-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.wpgss-mapping-container {
+    background: #fafafa;
+    border: 1px solid #e1e1e1;
+    border-radius: 6px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.wpgss-mapping-row td {
+    padding: 8px;
+    vertical-align: middle;
+}
+
+.wpgss-mapping-row input[type="text"] {
+    width: 100%;
+    min-width: 200px;
+    padding: 8px 12px;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    transition: border-color 0.2s ease;
+}
+
+.wpgss-mapping-row input[type="text"]:focus {
+    border-color: #007cba;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 124, 186, 0.1);
+}
+
+.wpgss-add-mapping {
+    margin-top: 10px;
+    color: #007cba;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.wpgss-add-mapping:hover {
+    color: #005a87;
+    text-decoration: underline;
+}
+
+.wpgss-remove-mapping {
+    color: #dc3545;
+    text-decoration: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.wpgss-remove-mapping:hover {
+    background: #f8d7da;
+    text-decoration: none;
+}
+
+/* =============================================================================
+   TOOLTIPS DE AYUDA
+============================================================================= */
+
+.wpgss-help-tip {
+    cursor: help;
+    color: #007cba;
+    font-size: 16px;
+    margin-left: 5px;
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    line-height: 18px;
+    text-align: center;
+    border-radius: 50%;
+    background: rgba(0, 124, 186, 0.1);
+    transition: all 0.2s ease;
+}
+
+.wpgss-help-tip:hover {
+    background: rgba(0, 124, 186, 0.2);
+    transform: scale(1.1);
+}
+
+.ui-tooltip {
+    background: #2c3e50;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 16px;
+    font-size: 13px;
+    max-width: 320px;
+    line-height: 1.4;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* =============================================================================
+   BOTONES MEJORADOS
+============================================================================= */
+
+.wpgss-test-button {
+    background: linear-gradient(135deg, #007cba 0%, #005a87 100%);
+    border: none;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.wpgss-test-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    background: linear-gradient(135deg, #005a87 0%, #004a6b 100%);
+    color: #fff;
+}
+
+.wpgss-test-button:disabled {
+    background: #ccc;
+    border: none;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.button-primary.wpgss-main-action {
+    background: linear-gradient(135deg, #00a32a 0%, #008a20 100%);
+    border: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.2s ease;
+}
+
+.button-primary.wpgss-main-action:hover {
+    background: linear-gradient(135deg, #008a20 0%, #007017 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    color: #fff;
+}
+
+/* =============================================================================
+   RESULTADOS DE TEST
+============================================================================= */
+
+#wpgss-test-result {
+    margin-top: 15px;
+    animation: slideDown 0.3s ease-out;
+}
+
+#wpgss-test-result .notice {
+    margin: 0;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* =============================================================================
+   MODAL DE PREVIEW
+============================================================================= */
+
+.wpgss-modal {
+    display: none;
+    position: fixed;
+    z-index: 100000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(44, 62, 80, 0.8);
+    backdrop-filter: blur(5px);
+}
+
+.wpgss-modal-content {
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 0;
+    border-radius: 12px;
+    width: 80%;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    animation: modalSlideIn 0.3s ease-out;
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.wpgss-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+    border-radius: 12px 12px 0 0;
+}
+
+.wpgss-modal-close {
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    color: rgba(255,255,255,0.8);
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.wpgss-modal-close:hover {
+    color: white;
+    background: rgba(255,255,255,0.2);
+}
+
+.mapping-preview {
+    background: #f8f9fa;
+    border: none;
+    padding: 20px;
+    font-family: 'Monaco', 'Menlo', monospace;
+    white-space: pre-wrap;
+    max-height: 400px;
+    overflow-y: auto;
+    margin: 20px;
+    border-radius: 6px;
+    line-height: 1.5;
+    color: #2c3e50;
+}
+
+/* =============================================================================
+   ESTADOS DE CARGA Y ANIMACIONES
+============================================================================= */
+
+.wpgss-loading {
+    opacity: 0.6;
+    pointer-events: none;
+    position: relative;
+}
+
+.wpgss-loading::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #007cba;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.wpgss-fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* =============================================================================
+   INDICADORES DE ESTADO
+============================================================================= */
+
+.wpgss-auto-extract {
+    color: #28a745;
+    font-style: italic;
+    margin-left: 10px;
+    animation: fadeIn 0.5s;
+    background: #d4edda;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.wpgss-file-ok {
+    color: #28a745;
+    font-style: italic;
+    margin-left: 10px;
+    background: #d4edda;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+/* =============================================================================
+   LOGS EXPANDIBLES
+============================================================================= */
+
+.wpgss-error-detail {
+    cursor: pointer;
+    color: #007cba;
+    text-decoration: underline;
+    font-size: 12px;
+    padding: 2px 4px;
+    border-radius: 3px;
+    transition: background-color 0.2s ease;
+}
+
+.wpgss-error-detail:hover {
+    background: #e3f2fd;
+    text-decoration: none;
+}
+
+.wpgss-error-full {
+    display: none;
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    padding: 12px;
+    margin-top: 8px;
+    font-family: 'Monaco', 'Menlo', monospace;
+    font-size: 11px;
+    white-space: pre-wrap;
+    max-height: 200px;
+    overflow-y: auto;
+    color: #721c24;
+    line-height: 1.4;
+}
+
+/* =============================================================================
+   ADVERTENCIAS Y VALIDACIONES
+============================================================================= */
+
+.sync-interval-warning {
+    color: #e65100 !important;
+    font-style: italic;
+    background: #fff8e1;
+    padding: 6px 10px;
+    border-radius: 4px;
+    border: 1px solid #ffcc02;
+    margin-top: 8px;
+    display: block;
+}
+
+/* =============================================================================
+   MEJORAS DE UX PARA FORMULARIOS
+============================================================================= */
+
+.form-table input[type="text"]:focus,
+.form-table input[type="email"]:focus,
+.form-table textarea:focus,
+.form-table select:focus {
+    border-color: #007cba;
+    box-shadow: 0 0 0 2px rgba(0, 124, 186, 0.1);
+    outline: none;
+}
+
+.form-table th {
+    padding-right: 20px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.form-table td .description {
+    margin-top: 6px;
+    font-style: italic;
+    color: #6c757d;
+}
+
+/* =============================================================================
+   RESPONSIVE DESIGN
+============================================================================= */
+
+@media (max-width: 1200px) {
+    .wpgss-status-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .wpgss-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .wpgss-modal-content {
+        width: 95%;
+        margin: 2% auto;
+    }
+    
+    .wpgss-mapping-row input[type="text"] {
+        min-width: 150px;
+    }
+    
+    .form-table th,
+    .form-table td {
+        display: block;
+        width: 100%;
+        padding: 10px 0;
+    }
+    
+    .form-table th {
+        border-bottom: 1px solid #e1e1e1;
+        margin-bottom: 5px;
+        padding-bottom: 8px;
+    }
+    
+    .wpgss-status-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .wpgss-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .wpgss-logs-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .wpgss-logs-filters select {
+        margin-bottom: 8px;
+    }
+    
+    .wpgss-stats-mini {
+        flex-direction: column;
+    }
+    
+    .wpgss-help-content {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .wpgss-help-section h3 {
+        font-size: 16px;
+        padding: 12px 16px;
+    }
+    
+    .wpgss-stat-card {
+        padding: 16px;
+    }
+    
+    .wpgss-stat-number {
+        font-size: 24px;
+    }
+}
+
+/* =============================================================================
+   SISTEMA DE NOTIFICACIONES
+============================================================================= */
+
+.wpgss-notifications {
+    position: fixed;
+    top: 32px;
+    right: 20px;
+    z-index: 999999;
+    max-width: 400px;
+}
+
+.wpgss-notification {
+    display: none;
+    background: white;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    margin-bottom: 12px;
+    padding: 16px;
+    border-left: 4px solid;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    animation: slideInRight 0.3s ease-out;
+}
+
+.wpgss-notification-success {
+    border-left-color: #28a745;
+    background: linear-gradient(90deg, #d4edda 0%, #ffffff 100%);
+}
+
+.wpgss-notification-error {
+    border-left-color: #dc3545;
+    background: linear-gradient(90deg, #f8d7da 0%, #ffffff 100%);
+}
+
+.wpgss-notification-warning {
+    border-left-color: #ffc107;
+    background: linear-gradient(90deg, #fff3cd 0%, #ffffff 100%);
+}
+
+.wpgss-notification-info {
+    border-left-color: #17a2b8;
+    background: linear-gradient(90deg, #d1ecf1 0%, #ffffff 100%);
+}
+
+.wpgss-notification-icon {
+    font-size: 18px;
+    flex-shrink: 0;
+    line-height: 1;
+}
+
+.wpgss-notification-message {
+    flex: 1;
+    color: #2c3e50;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+.wpgss-notification-close {
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: #6c757d;
+    cursor: pointer;
+    padding: 0;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+}
+
+.wpgss-notification-close:hover {
+    background: rgba(0,0,0,0.1);
+    color: #2c3e50;
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* =============================================================================
+   HIGHLIGHT PARA NAVEGACIÓN
+============================================================================= */
+
+.wpgss-highlight {
+    background: linear-gradient(90deg, #fff3cd 0%, transparent 100%);
+    transition: background-color 0.3s ease;
+    padding: 8px;
+    border-radius: 6px;
+    margin: -8px;
+}
+
+/* =============================================================================
+   MODAL BODY LOCK
+============================================================================= */
+
+body.wpgss-modal-open {
+    overflow: hidden;
+}
+
+/* =============================================================================
+   MEJORAS ADICIONALES
+============================================================================= */
+
+/* Contador de logs */
+.wpgss-logs-counter {
+    background: #f8f9fa;
+    padding: 8px 12px;
+    border-radius: 4px;
+    border: 1px solid #e9ecef;
+    font-size: 13px;
+    color: #6c757d;
+    margin: 10px 0;
+}
+
+/* Mejoras para campos de mapeo */
+.form-table thead th {
+    background: #f8f9fa;
+    padding: 12px 8px;
+    font-weight: 600;
+    color: #495057;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.form-table tbody td {
+    padding: 12px 8px;
+    vertical-align: middle;
+    border-bottom: 1px solid #e9ecef;
+}
+
+/* Estados de conexión mejorados */
+.wpgss-connection-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.wpgss-connection-status.connected {
+    background: #d4edda;
+    color: #155724;
+}
+
+.wpgss-connection-status.disconnected {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.wpgss-connection-status.testing {
+    background: #fff3cd;
+    color: #856404;
+}
+
+/* Animación para elementos que aparecen */
+.wpgss-appear {
+    animation: appear 0.4s ease-out;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Separadores visuales */
+.wpgss-separator {
+    height: 1px;
+    background: linear-gradient(90deg, transparent 0%, #dee2e6 50%, transparent 100%);
+    margin: 24px 0;
+}
+
+/* Badges mejorados */
+.wpgss-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.wpgss-badge-success {
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.wpgss-badge-warning {
+    background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+
+.wpgss-badge-error {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Scrollbar personalizado para logs y modales */
+.wpgss-error-full::-webkit-scrollbar,
+.mapping-preview::-webkit-scrollbar,
+.wpgss-modal-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.wpgss-error-full::-webkit-scrollbar-track,
+.mapping-preview::-webkit-scrollbar-track,
+.wpgss-modal-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.wpgss-error-full::-webkit-scrollbar-thumb,
+.mapping-preview::-webkit-scrollbar-thumb,
+.wpgss-modal-content::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+.wpgss-error-full::-webkit-scrollbar-thumb:hover,
+.mapping-preview::-webkit-scrollbar-thumb:hover,
+.wpgss-modal-content::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Print styles */
+@media print {
+    .wpgss-help-container {
+        background: white;
+        box-shadow: none;
+        border: none;
+    }
+    
+    .wpgss-help-section {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+    
+    .wpgss-modal,
+    .wpgss-notifications {
+        display: none !important;
+    }
+} {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border: 1px solid #e2e4e7;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.wpgss-stats
